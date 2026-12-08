@@ -33,6 +33,7 @@ jobs:
     needs: Build-Maven
     permissions:
       contents: write
+      issues: write
     uses: avioconsulting/shared-workflows/.github/workflows/maven-release.yml@main
     secrets: inherit
     with:
